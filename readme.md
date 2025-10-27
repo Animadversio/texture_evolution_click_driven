@@ -71,6 +71,7 @@ Over time, the means drift toward regions of latent space producing images you p
 
 
 ### Example Screen
+![](demo_screenshot.jpg)
 Left panel shows:
 * Current mean (xmean)
 * Previous mean (xold)
